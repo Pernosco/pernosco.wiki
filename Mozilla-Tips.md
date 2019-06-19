@@ -1,6 +1,14 @@
+# Try Linux64 debug #
+
+Pernosco only processes failures in linux64-debug tests on try. If your try push doesn't run any linux64-debug tests, Pernosco will ignore it.
+
 # Hiding pushes from Pernosco #
 
-Add `nopernosco` to your topmost commit.
+To force Pernosco to completely ignore a push, add `nopernosco` to your topmost commit.
+
+# No-opt builds #
+
+Debugging works better with optimizations disabled. If you include "noopt" in your try push ([example](https://hg.mozilla.org/try/rev/266dfd65efa3332072bcd1160c4fd3f328e24ec3)) Pernosco will try using a noopt build to reproduce the failure.
 
 # Submitting local recordings to Pernosco #
 
