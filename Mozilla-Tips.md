@@ -8,7 +8,7 @@ To force Pernosco to completely ignore a push, add `nopernosco` to your topmost 
 
 # No-opt builds #
 
-Debugging works better with optimizations disabled. If you include "noopt" in your try push ([example](https://hg.mozilla.org/try/rev/266dfd65efa3332072bcd1160c4fd3f328e24ec3)) Pernosco will try using a noopt build to reproduce the failure.
+Debugging works better with optimizations disabled. If you select a `build-linux64-noopt/debug` build in your try push ([example](https://hg.mozilla.org/try/rev/266dfd65efa3332072bcd1160c4fd3f328e24ec3)) Pernosco will try using a noopt build to reproduce the failure.
 
 # Submitting local recordings to Pernosco #
 
