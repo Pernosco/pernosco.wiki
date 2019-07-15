@@ -12,4 +12,4 @@ Debugging works better with optimizations disabled. If you select a `build-linux
 
 # Submitting local recordings to Pernosco #
 
-Use [`pernosco-submit`](https://github.com/Pernosco/pernosco-submit). If you don't have the necessary credentials, email robert@ocallahan.org.
+Use [`pernosco-submit`](https://github.com/Pernosco/pernosco-submit). If you don't have the necessary credentials, email robert@ocallahan.org. You *must* use a @mozilla.com email address in `PERNOSCO_USER`.
