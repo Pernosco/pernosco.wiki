@@ -13,3 +13,7 @@ Debugging works better with optimizations disabled. If you select a `build-linux
 # Submitting local recordings to Pernosco #
 
 Use [`pernosco-submit`](https://github.com/Pernosco/pernosco-submit). If you don't have the necessary credentials, email robert@ocallahan.org. You *must* use a @mozilla.com email address in `PERNOSCO_USER`.
+
+# Accessing traces #
+
+The easiest way to ensure you can access Pernosco traces is to add a verified @mozilla.com email address to your Github account. If this is impossible for some reason (e.g. you're a Mozilla volunteer), send email to robert@ocallahan.org to get added.
