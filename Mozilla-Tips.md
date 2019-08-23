@@ -16,4 +16,8 @@ Use [`pernosco-submit`](https://github.com/Pernosco/pernosco-submit). If you don
 
 # Accessing traces #
 
-The easiest way to ensure you can access Pernosco traces is to add a verified @mozilla.com email address to your Github account. If this is impossible for some reason (e.g. you're a Mozilla volunteer), send email to robert@ocallahan.org to get added.
+There is no way to guess or list the `https://pernos.co/debug/.../index.html` session URLs (unless you are Pernosco staff). If Pernosco sends you a session URL, it is only accessible to whomever you share that URL with.
+
+Also, Mozilla sessions by default are only accessible to Github users who have a verified @mozilla.com email  address attached to their Github account. If this is impossible for you for some reason (e.g. you're a Mozilla volunteer), send email to robert@ocallahan.org to get added.
+
+We have made some Mozilla sessions public for demo purposes, but those are Mozilla recordings that we produced in Pernosco infrastructure using public information. We will not make user-uploaded recordings public unless specifically requested.
