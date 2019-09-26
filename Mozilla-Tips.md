@@ -6,6 +6,10 @@ Pernosco only processes failures in linux64-debug tests on try. If your try push
 
 To force Pernosco to completely ignore a push, add `nopernosco` to your topmost commit.
 
+# Reproducing arbitrary Taskcluster job failures #
+
+Mozilla users can use the "self-serve" interface to request the reproduction of any Taskcluster test job. Use URLs of the form `https://pernos.co/self-service-api/mozilla/<task-group-ID>/<task-ID>/self-service.html`
+
 # No-opt builds #
 
 Debugging works better with optimizations disabled. If you select a `build-linux64-noopt/debug` build in your try push ([example](https://hg.mozilla.org/try/rev/266dfd65efa3332072bcd1160c4fd3f328e24ec3)) Pernosco will try using a noopt build to reproduce the failure.
