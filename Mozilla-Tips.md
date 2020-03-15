@@ -8,7 +8,7 @@ To force Pernosco to completely ignore a push, add `nopernosco` to your topmost 
 
 # Reproducing arbitrary Taskcluster job failures #
 
-Mozilla users can use the "self-serve" interface to request the reproduction of any Taskcluster test job. Use URLs of the form `https://pernos.co/self-service-api/mozilla/<task-group-ID>/<task-ID>/self-service.html`
+Mozilla users can use the "self-serve" interface to request the reproduction of any supported Taskcluster test job. Use URLs of the form `https://pernos.co/self-service-api/mozilla/<task-ID>/self-service.html`
 
 # No-opt builds #
 
