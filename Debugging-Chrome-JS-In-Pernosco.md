@@ -5,4 +5,4 @@
 ```
 rr <chrome-dir>/chrome --js-flags="--prof --prof-sampling-interval 1000000 --jitless --no-compilation-cache" --enable-logging=stderr --v8-cache-options=none ...
 ```
-Chrome will be slow. Sometimes, very slow. If things don't work at all, let us know. Sometimes terminating Chrome with ctrl-C or by other means may not work. The most reliable way right now is to send SIGTERM to the rr process from another terminal.
+Chrome will be slow. Sometimes, very slow. It helps to start with a profile that defaults to a small window size. If things don't work at all, let us know. Sometimes terminating Chrome with ctrl-C or by other means may not work. The most reliable way right now is to send SIGTERM to the rr process from another terminal.
