@@ -68,15 +68,15 @@ index 84b9ad4990..00a17dc8ef 100644
  
  STACK_FRAME_TYPE_LIST(FRAME_CONST)
  
-@@ -673,7 +684,7 @@ def emit_set(out, consts):
+@@ -675,7 +686,7 @@ def emit_set(out, consts):
          for const in consts:
                  name = ws.sub('', const['name'])
                  value = ws.sub('', str(const['value']))  # Can be a number.
--                out.write('int v8dbg_%s = %s;\n' % (name, value))
-+                out.write('V8_EXPORT int v8dbg_%s = %s;\n' % (name, value))
-         out.write('\n');
+-                lines.add('int v8dbg_%s = %s;\n' % (name, value))
++                lines.add('V8_EXPORT int v8dbg_%s = %s;\n' % (name, value))
  
- #
+         for line in lines:
+                 out.write(line);
 HERE
 ```
 # Running Chromium to support JS debugging
