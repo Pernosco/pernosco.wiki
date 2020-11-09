@@ -79,3 +79,6 @@ index 84b9ad4990..00a17dc8ef 100644
  #
 HERE
 ```
+# Running Chromium to support JS debugging
+
+Pass the command-line parameters `--js-flags="--prof --prof-sampling-interval 1000000 --jitless --expose-gc --no-compilation-cache" --v8-cache-options=none`.
