@@ -27,3 +27,7 @@ Received signal 11 SEGV_MAPERR 000009800062
 #9 0x557b933355cc v8::internal::Logger::ResourceEvent()
 #10 0x557b932168a5 v8::internal::Heap::MarkCompact()
 ```
+
+## JS debugging limitations
+
+The callees view does not show native callees of JS functions (or JS callees of native functions).
