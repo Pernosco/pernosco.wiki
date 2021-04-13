@@ -11,7 +11,7 @@ echo v8_postmortem_support=true >> out/Default/args.gn
 
 Pass the command-line parameters `--no-sandbox --js-flags="--log --jitless --no-compilation-cache" --v8-cache-options=none`.
 
-`--no-sandbox` is only necessary because with `--js-flags=--log`, garbage collection crashes with
+`--no-sandbox` is only necessary because with `--js-flags=--log` and revision 76bf5bccf42f7159ef2333b5282e61b0dee4f99e, garbage collection crashes with
 ```
 ../../sandbox/linux/seccomp-bpf-helpers/sigsys_handlers.cc:**CRASHING**:seccomp-bpf failure in syscall 0098
 Received signal 11 SEGV_MAPERR 000009800062
