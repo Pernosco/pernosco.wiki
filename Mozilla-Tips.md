@@ -12,6 +12,16 @@ To force Pernosco to completely ignore a push, add `nopernosco` to your topmost 
 
 Mozilla users can use the "self-serve" interface to request the reproduction of any supported Taskcluster test job. Use URLs of the form `https://pernos.co/self-service-api/mozilla/<task-ID>/self-service.html`
 
+The pernosco automation will attempt to identify all distinct test failures (as identified by `TEST-UNEXPECTED-FAIL` or similar) associated with the test job so that the specific test that failed can be run under automation.  Failures that do not identify a specific test as failing will not be detected and cannot be reproduced.  (This is intentional, as attempting to run the entire test corpus from a test job would take a long time, result in an unwieldy trace, and usually result in a test failure unrelated to the failure you are trying to reproduce.)
+
+These test failures will be presented as a list of test names with radio buttons next to them.  If you do not see one or more tests listed, then one or more of the following is true:
+1. No test failures were identified.
+2. The test job in question isn't supported by pernosco's automation.  This could be for many reasons:
+  - The test job was not on a supported platform.  (Pernosco only works on linux64 for Mozilla automation.)
+  - The job type is not supported by pernosco's automation (yet).  Consider asking in "Pernosco (Mozilla)" on https://chat.mozilla.org/.
+
+When you click on the "Reproduce" button, you will eventually see an alert that the server received your request.  This could take a few minutes and make you wonder if you pressed the button if a server is being spun-up to deal with your request.  This is tracked by https://github.com/Pernosco/pernosco/issues/21
+
 ## No-opt builds ##
 
 Debugging works better with optimizations disabled. If you select a `build-linux64-noopt/debug` build in your try push ([example](https://hg.mozilla.org/try/rev/266dfd65efa3332072bcd1160c4fd3f328e24ec3)) Pernosco will try using a noopt build to reproduce the failure.
