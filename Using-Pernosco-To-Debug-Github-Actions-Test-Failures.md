@@ -11,6 +11,12 @@ See https://github.com/Pernosco/github-actions-test/commit/d3defd861989c153c298e
 
 ![Pernosco "debug" status with Details link to Pernosco debugging sessions](https://github.com/Pernosco/wiki-images/blob/main/GithubActionsDemo.png)
 
+## Additional Features
+
+Add `PERNOSCO_RR_RECORD_ARGS: --chaos` to enable <a href="https://robert.ocallahan.org/2016/02/introducing-rr-chaos-mode.html">rr chaos mode</a> for improved reproduction of hard-to-reproduce bugs.
+
+Add `PERNOSCO_RETRIES: n` to request that the step be retried `n` times to try to reproduce a failure. `n` is currently limited to 10.
+
 ## Caveats
 
 This only works for projects explicitly authorized. Contact inquiries@pernos.co to request authorization.
